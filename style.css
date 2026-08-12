@@ -1,0 +1,48 @@
+.search-box{
+    width: 600px;
+    height: 50px;
+    
+
+}
+.search-bar{
+    display: flex;
+    justify-content: center;
+    height: 80px;
+    background-color: antiquewhite;
+}
+.search-div{
+    padding-top: 10px;
+}
+.search-button{
+    padding-top: 25px;
+}
+.product-container{
+    display: flex;
+    justify-content: space-around;
+
+}
+.thumb{
+    width: 70%;
+    height: 50%;
+}
+.card{
+    padding-top: 10px;
+    text-align: center;
+    width: 60%;
+    text-align: center;
+}
+.search-box{
+    width: 100%;
+}
+.search-button{
+    padding-left: 4%;
+}
+.addto-card{
+    border-right:1px solid black;
+    justify-content: space-around;
+    width: 20%;
+}
+.thumb_search{
+    width: 70%;
+    height: 50%;
+}
